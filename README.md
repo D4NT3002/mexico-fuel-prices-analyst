@@ -32,3 +32,29 @@ This leads to the following reserch questions:
 4. Is it possible to forecast monthly fuel prices for 2027?
 5. How does the SARIMAX statistical forecasting model use historical data and projected inflation to estimate fuel prices for 2027?
 
+### Data Sources
+
+This project uses two datasets obtained from official Mexican government sources.
+
+**1. Historical Fuel Prices — Comisión Nacional de Energía (CNE)**
+
+- **Dataset:** Average daily and monthly fuel prices at service stations in Mexico.
+- **Period:** January 2017 – October 2026.
+- **Frequency:** Daily observations, subsequently aggregated into monthly averages.
+- **Variables:** Date, Regular gasoline price, Premium gasoline price, and diesel price.
+- **Unit:** Mexican pesos per liter (MXN/L).
+- **Original format:** Excel (.xlsx).
+- **Source:** [Official fuel price information — CRE/CNE](https://www.gob.mx/cre/documentos/precios-de-gasolinas-y-diesel).
+
+**2. Inflation Data — Instituto Nacional de Estadística y Geografía (INEGI)**
+
+- **Dataset:** National Consumer Price Index (INPC), monthly inflation series.
+- **Period:** January 2017 – October 2026.
+- **Frequency:** Monthly.
+- **Variable:** Monthly percentage change in the general consumer price index.
+- **Unit:** Percentage (%).
+- **Original format:** CSV.
+- **Source:** [INEGI — Monthly Inflation](https://inegi.org.mx/app/indicesdeprecios/Estructura.aspx?ST=Inflaci%C3%B3n+Mensual&T=%C3%8Dndices+de+Precios+al+Consumidor&idEstructura=112001700020).
+
+Both datasets were used to examine historical fuel price trends, calculate inflation-adjusted prices, and develop statistical forecasts for 2027.
+
