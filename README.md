@@ -70,7 +70,11 @@ The data were analyzed using Python. The main libraries and tools used to develo
 
 ### Exploratory Data Analysis (EDA)
 
-The project was began with the extraction data from official web site, then the structure of data was transformed to dataframe for its easy tratament with pandas. So, the first step was plotting data to visualize how was the evolution of the fuel price changes from January 2017 to october 2026. We can hope that a new update exist later this analysis. Subsequently, 
+The project was began with the extraction data from official web site, then the structure of data was transformed to dataframe for its easy tratament with pandas. So, the first step was plotting data to visualize how was the evolution of the fuel price changes from January 2017 to october 2026. We can hope that a new update exist later this analysis. 
+
+![Historical Fuel Prices](images/evolucion_precios.png)
+
+Subsequently, 
 
 
 ### Inflation-adjusted Prices
