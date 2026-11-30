@@ -58,3 +58,51 @@ This project uses two datasets obtained from official Mexican government sources
 
 Both datasets were used to examine historical fuel price trends, calculate inflation-adjusted prices, and develop statistical forecasts for 2027.
 
+### Methodology
+
+The data were analyzed using Python. The main libraries and tools used to develop this analysis were:
+
+1. **pandas:** Used for data extraction, transformation, and loading from locally stored files. It was also used to perform Exploratory Data Analysis (EDA) and identify patterns and characteristics in fuel price changes.
+2. **NumPy:** Used to perform mathematical and numerical operations.
+3. **Matplotlib:** Used to visualize the data and present the results obtained from the analysis.
+4. **scikit-learn:** Used to evaluate the accuracy of the forecasting models through metrics such as Mean Absolute Error (MAE).
+5. **statsmodels:** Used to develop the SARIMAX statistical forecasting models, analyze time-series behavior, and generate monthly inflation and fuel price forecasts for 2027.
+
+### Exploratory Data Analysis (EDA)
+
+The project was began with the extraction data from official web site, then the structure of data was transformed to dataframe for its easy tratament with pandas. So, the first step was plotting data to visualize how was the evolution of the fuel price changes from January 2017 to october 2026. We can hope that a new update exist later this analysis. Subsequently, 
+
+
+### Inflation-adjusted Prices
+
+
+### Forecasting with SARIMAX
+
+
+### Results and Discussion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
