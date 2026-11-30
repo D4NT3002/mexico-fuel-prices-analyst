@@ -74,10 +74,11 @@ The project began with data extraction from official government websites. The da
 The first step was to visualize the historical data through plots to understand how fuel prices evolved in Mexico from January 2017 to October 2026. Therefore, this analysis could be updated to incorporate new observations and evaluate potential changes in the results.
 The results show that nominal fuel prices generally increased between 2017 and 2026. However, a significant decline in fuel prices was observed during the COVID-19 pandemic period in 2020.
 
-![Historical Fuel Prices](images/evolucion_precios.png)
+![Historical Fuel Prices](images/evolucion_precios_promedio.png)
 
 Subsequently, the monthly average fuel prices were calculated for the entire study period and plotted to identify potential convergence points among the fuel price trends. The minimum and maximum annual percentage changes in fuel prices were calculated to examine the magnitude of price fluctuations. The results show that price increases were more frequent than decreases across the three fuel types during the study period.
 
+![Maximum and minimum annual percentage changes in fuel prices](images/min_max_precios.png)
 
 ### Inflation-adjusted Prices
 
