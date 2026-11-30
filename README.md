@@ -17,3 +17,18 @@ Este trabajo se realizó partiendo de la curiosidad por conocer, comprender y ca
 Con las herramientas informáticas actuales podemos acceder a otra parte del tema que los espacios informativos nos cuentan y cómo otros eventos internacionales influyen dentro de la economía mexicana. 
 El trabajo que estás a punto de leer contiene datos sin alteraciones extraídos de fuentes oficiales por lo que puedes buscarlos y reproducir el análisis. 
 Este breve análisis contiene una transformación de datos y almacenamiento local de la información como también un análisis exploratorio de datos (EDA) y finalizamos con una predicción sobre la inflación 2027 al mismo tiempo que la predicción de los precios de las gasolinas regular-magna, premium y diésel para el año 2027 con el modelo estadístico de series temporales SARIMAX.
+
+### Project Objectives
+
+In this job aims to analize changes in fuel prices at gas stations in México from january 2017 to october 2026, focusing on three types of fuels, "Regular" gasoline, "Premium" gasonline and "Diésel". Additionally, the project examines fuel prices adjusted for inflation and explores how international political and economics events may influence fuel prices in México.
+
+### Research Questions
+
+This leads to the following reserch questions:
+
+1. How did fuel prices change from month to month?
+2. How much did fuel prices  change between January 2017 and October 2026?
+3. What external factors might habe influenced fuel prices in México?
+4. Is it possible to forecast monthly fuel prices for 2027?
+5. How does the SARIMAX statistical forecasting model use historical data and projected inflation to estimate fuel prices for 2027?
+
