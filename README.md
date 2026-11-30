@@ -91,8 +91,27 @@ These results represent nominal price changes between two specific dates and do 
 | Premium Gasoline | 10.81 | 60.76% | 17.79 | 2017-01-01 | 28.60 | 2026-10-31 |
 | Diesel | 9.93 | 58.27% | 17.04 | 2017-01-01 | 26.97 | 2026-10-31 |
 
+Over time, Regular and Premium gasoline prices generally followed similar upward trends. However, from 2025 onward, the price gap between the two fuels began to widen, becoming particularly pronounced in 2026, with Premium gasoline experiencing the larger price increase.
+
+![Regular and Premium changes in fuel prices](images/diferencia_precios.png)
 
 ### Inflation-adjusted Prices
+
+After adjusting fuel prices for inflation, the results reveal different trends across the three fuel types.
+
+Although nominal prices increased between January 2017 and October 2026, Regular gasoline experienced a **5.76% decrease in its real price**. In contrast, Premium gasoline and diesel recorded real price increases of **2.22% and 0.65%**, respectively.
+
+These findings demonstrate the importance of distinguishing between nominal and inflation-adjusted prices when analyzing historical fuel price trends.
+
+#### Inflation-Adjusted Fuel Prices (2017–2026)
+
+| Fuel Type | Jan. 2017 Nominal (MXN/L) | Jan. 2017 Real (MXN/L) | Oct. 2026 Nominal / Real (MXN/L) | Real Price Change (%) |
+|:----------|--------------------------:|-----------------------:|---------------------------------:|----------------------:|
+| Regular Gasoline | 16.01 | 25.14 | 23.69 | -5.76% |
+| Premium Gasoline | 17.81 | 27.98 | 28.60 | +2.22% |
+| Diesel | 17.07 | 26.81 | 26.99 | +0.65% |
+
+*Note: Real prices are expressed in October 2026 Mexican pesos using an inflation index reconstructed from INEGI monthly inflation rates. The comparison uses monthly average prices for January 2017 and October 2026.*
 
 
 ### Forecasting with SARIMAX
