@@ -44,7 +44,7 @@ This project uses two datasets obtained from official Mexican government sources
 - **Variables:** Date, Regular gasoline price, Premium gasoline price, and diesel price.
 - **Unit:** Mexican pesos per liter (MXN/L).
 - **Original format:** Excel (.xlsx).
-- **Source:** [Official fuel price information — CRE/CNE]([https://www.gob.mx/cre/documentos/precios-de-gasolinas-y-diesel](https://www.gob.mx/cne/articulos/consulta-de-datos-abiertos)).
+- **Source:** [Official fuel price information — CRE/CNE](https://www.gob.mx/cne/articulos/consulta-de-datos-abiertos).
 
 **2. Inflation Data — Instituto Nacional de Estadística y Geografía (INEGI)**
 
