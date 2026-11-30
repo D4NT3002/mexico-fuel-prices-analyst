@@ -80,6 +80,18 @@ Subsequently, the monthly average fuel prices were calculated for the entire stu
 
 ![Maximum and minimum annual percentage changes in fuel prices](images/min_max_precios.png)
 
+Then, the project was 
+
+
+#### Nominal Fuel Price Changes (2017–2026)
+
+| Fuel Type | Difference (MXN/L) | Increase (%) | Initial Price (MXN/L) | Initial Date | Final Price (MXN/L) | Final Date |
+|:----------|-------------------:|-------------:|----------------------:|:-------------|--------------------:|:-----------|
+| Regular Gasoline | 7.70 | 48.16% | 15.99 | 2017-01-01 | 23.69 | 2026-10-31 |
+| Premium Gasoline | 10.81 | 60.76% | 17.79 | 2017-01-01 | 28.60 | 2026-10-31 |
+| Diesel | 9.93 | 58.27% | 17.04 | 2017-01-01 | 26.97 | 2026-10-31 |
+
+
 ### Inflation-adjusted Prices
 
 
