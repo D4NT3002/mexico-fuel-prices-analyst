@@ -80,8 +80,8 @@ Subsequently, the monthly average fuel prices were calculated for the entire stu
 
 ![Maximum and minimum annual percentage changes in fuel prices](images/min_max_precios.png)
 
-Then, the project was 
-
+Between January 1, 2017, and October 31, 2026, nominal fuel prices increased across all three fuel types in Mexico. Premium gasoline recorded the largest percentage increase (60.76%), followed by diesel (58.27%) and Regular gasoline (48.16%).
+These results represent nominal price changes between two specific dates and do not account for inflation.
 
 #### Nominal Fuel Price Changes (2017–2026)
 
