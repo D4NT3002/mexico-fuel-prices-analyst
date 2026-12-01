@@ -134,7 +134,16 @@ However, this agreement does not necessarily mean that all gasoline prices are p
 In this section, the analysis shifts from historical data exploration to forecasting, aiming to provide new insights into fuel price behavior and to understand how price increases and decreases may be associated with inflation.
 Additionally, the study explores whether monthly inflation itself can be forecast and whether these inflation projections can be used to estimate fuel prices for 2027 using the SARIMAX statistical forecasting model.
 
-#### Forecasting with SARIMAX for inflation
+
+#### Forecasting Inflation with SARIMAX
+
+Historical inflation data were analyzed to understand how inflation has evolved over time. As discussed in the previous section, the comparison between nominal and inflation-adjusted fuel prices revealed important differences, highlighting the role of inflation in understanding price behavior.
+Building on these findings, the historical inflation data were used to develop a forecasting model for 2027. For this purpose, SARIMAX, a statistical time-series forecasting model, was employed.
+To evaluate its predictive performance, the model was first trained using historical data from 2017 to 2024. It was then used to forecast monthly inflation from January 2025 to October 2026, allowing its predictions to be compared with the inflation rates actually observed during that period.
+The following chart illustrates this comparison. The blue line represents the observed monthly inflation rates, while the orange line shows the corresponding SARIMAX forecasts.
+Additionally, the black dashed vertical line marks the escalation of the conflict involving Iran and the disruption of maritime traffic through the Strait of Hormuz in late February 2026. These events introduced uncertainty into international energy markets and provide relevant geopolitical context for interpreting the economic conditions of that period.
+
+
 
 
 ### Results and Discussion
