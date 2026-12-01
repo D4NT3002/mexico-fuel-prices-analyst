@@ -95,6 +95,15 @@ Over time, Regular and Premium gasoline prices generally followed similar upward
 
 ![Regular and Premium changes in fuel prices](images/diferencia_precios.png)
 
+Throughout this analysis, a significant decline in fuel prices was observed during the COVID-19 pandemic in 2020. This behavior coincided with the economic disruptions associated with the pandemic. Furthermore, 2020 recorded the highest annual volatility in fuel prices during the 2017–2025 study period.
+
+![Volatility in fuel annual prices](images/volatilidad.png)
+
+The following chart shows how fuel prices changed during 2019, 2020, and 2021. While price movements were relatively gradual in 2019 and 2021, sharp price fluctuations were observed in 2020, helping to explain the higher volatility recorded that year.
+Volatility does not indicate whether fuel prices increase or decrease; rather, it reflects the degree of variability in price changes, regardless of their direction.
+
+![Fuel annual prices](images/media_precios_pandemia.png)
+
 ### Inflation-adjusted Prices
 
 After adjusting fuel prices for inflation, the results reveal different trends across the three fuel types.
@@ -113,8 +122,19 @@ These findings demonstrate the importance of distinguishing between nominal and 
 
 *Note: Real prices are expressed in October 2026 Mexican pesos using an inflation index reconstructed from INEGI monthly inflation rates. The comparison uses monthly average prices for January 2017 and October 2026.*
 
+The following chart, titled "Gasolina Regular: Precio Nominal vs. Real," shows how Regular gasoline prices have changed over time.
+The blue line represents nominal fuel prices, while the orange line shows inflation-adjusted prices expressed in October 2026 Mexican pesos. This comparison allows us to understand how the real value of gasoline prices has evolved over the study period.
+In addition, the black dashed vertical line marks the beginning of the Mexican government's fuel price stabilization agreement in 2025, which aims to keep Regular gasoline prices below 24 MXN per liter at participating gas stations.
+However, this agreement does not necessarily mean that all gasoline prices are permanently regulated or that government support is provided only when prices exceed 24 MXN per liter. The observed price stability may be associated with this policy, but the chart alone cannot establish a causal relationship.
+
+![Regular fuel prices](images/regular_nominal_real.png)
 
 ### Forecasting with SARIMAX
+
+In this section, the analysis shifts from historical data exploration to forecasting, aiming to provide new insights into fuel price behavior and to understand how price increases and decreases may be associated with inflation.
+Additionally, the study explores whether monthly inflation itself can be forecast and whether these inflation projections can be used to estimate fuel prices for 2027 using the SARIMAX statistical forecasting model.
+
+#### Forecasting with SARIMAX for inflation
 
 
 ### Results and Discussion
