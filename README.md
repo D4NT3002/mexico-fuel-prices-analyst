@@ -143,7 +143,21 @@ To evaluate its predictive performance, the model was first trained using histor
 The following chart illustrates this comparison. The blue line represents the observed monthly inflation rates, while the orange line shows the corresponding SARIMAX forecasts.
 Additionally, the black dashed vertical line marks the escalation of the conflict involving Iran and the disruption of maritime traffic through the Strait of Hormuz in late February 2026. These events introduced uncertainty into international energy markets and provide relevant geopolitical context for interpreting the economic conditions of that period.
 
+![Inflation](images/inflacion_mensual.png)
 
+#### Forecasting Reguar and Premium prices with SARIMAX
+
+To assess the reliability of the SARIMAX model, the same methodology used for inflation forecasting was applied to estimate Regular and Premium gasoline prices.
+The following charts illustrate the behavior of both fuel types by comparing observed prices with model predictions. The black dashed vertical line marks the beginning of the forecasting period, while the orange line represents observed nominal prices and the green dashed line shows the estimated gasoline prices.
+It is also important to recall that, in late February 2026, an international conflict contributed to a sharp increase in fuel prices, highlighting the influence of geopolitical events on energy markets.
+
+**Regular Gasoline**
+
+![Regular Gasoline Forecast](images/pronostico_regular.png)
+
+**Premium Gasoline**
+
+![Premium Gasoline Forecast](images/pronostico_premium.png)
 
 
 ### Results and Discussion
