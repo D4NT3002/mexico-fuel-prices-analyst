@@ -162,8 +162,49 @@ It is also important to recall that, in late February 2026, an international con
 
 ### Results and Discussion
 
+#### 1. Regular Gasoline Price Forecast
+
+Building on the historical analysis of fuel prices and inflation, this section presents the estimated behavior of gasoline prices throughout 2027.
+The forecasting process was carried out in two stages. First, monthly inflation was projected using the SARIMAX statistical model. These inflation estimates were then incorporated as an external variable into a second SARIMAX model to forecast future fuel prices.
+For Regular gasoline, the results suggest that nominal prices may remain relatively stable throughout 2027, fluctuating around **23.50 MXN per liter**. This projection reflects the historical patterns identified by the model, including the price behavior observed through October 2026.
+
+![Regular Gasoline Forecast 2027](images/resultados_regular.png)
+
+#### 2. Regular Gasoline: 95% Forecast Interval
+
+The light-blue shaded area surrounding the forecast represents the model's **95% forecast interval**, which illustrates the uncertainty associated with future price estimates.
+As the forecasting horizon extends further into 2027, the interval becomes wider, reflecting greater uncertainty about future prices.
+This interval should not be interpreted as a guarantee that gasoline prices will remain within these boundaries. Instead, it represents a statistical estimate based on the model's assumptions and the projected inflation values.
+
+![regular Gasoline Forecast_2027](images/resultados_regular_confianza.png)
 
 
+#### 3. Premium Gasoline Price Forecast
+
+Similarly, the historical behavior of Premium gasoline was analyzed using the SARIMAX model, incorporating the previously estimated monthly inflation rates for 2027.
+Unlike Regular gasoline, Premium experienced a substantial price increase during 2026. Nevertheless, after incorporating the latest available observations, the model projects that Premium gasoline prices may stabilize at approximately **28.40 MXN per liter** throughout 2027.
+This result suggests that, under the historical patterns captured by the model, the sharp increase observed in 2026 is not expected to continue at the same rate during the forecasting period.
+
+![Premium Gasoline Forecast 2027](images/resultados_premium.png)
+
+
+#### 4. Premium Gasoline: 95% Forecast Interval
+
+As with Regular gasoline, the Premium forecast includes a 95% forecast interval, represented by the light-blue shaded area.
+This interval provides a range of potential price outcomes under the statistical assumptions of the SARIMAX model. Its gradual expansion over time reflects increasing uncertainty as predictions extend further into the future.
+Although the central forecast suggests relatively stable prices, actual market conditions may cause future observations to differ from these estimates.
+
+![Premium Gasoline Forecast](images/resultados_premium_confianza.png)
+
+#### Forecast Limitations and Economic Considerations
+
+These forecasts should not be interpreted as guaranteed future prices. They represent statistical projections based on historical fuel prices and estimated inflation, rather than predictions of future geopolitical or economic events.
+If international energy markets remain relatively stable and no major disruptions occur, fuel prices could follow trajectories similar to those estimated by the models.
+However, improvements in economic conditions, energy supply, or transportation costs could contribute to lower fuel prices. Conversely, armed conflicts, disruptions to international trade routes, or interruptions in fuel production could place upward pressure on prices.
+These events may affect Mexico even when the country is not directly involved in the conflicts, particularly through changes in international energy prices and supply chains.
+Therefore, the forecasts should be understood as **conditional estimates based on the information available through October 2026**, rather than definitive predictions of economic conditions in 2027.
+
+Furthermore, the forecast intervals do not fully account for uncertainty in the inflation projections used as inputs. Unexpected economic or geopolitical events could lead to outcomes beyond the estimated ranges.
 
 
 
